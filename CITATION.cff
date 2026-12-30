@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: Please cite the paper when referring to this code. All rights reserved (see LICENSE).
+title: Code for conformal calibration of the crop margin for brain tumor regions of interest
+type: software
+authors:
+  - family-names: Sharma
+    given-names: Manish Kumar
+    affiliation: Dr B R Ambedkar National Institute of Technology Jalandhar
+  - family-names: Behera
+    given-names: Lalatendu
+    affiliation: Dr B R Ambedkar National Institute of Technology Jalandhar

@@ -1,0 +1,11 @@
+torch>=2.4,<2.16
+torchvision
+monai==1.6.2
+numpy
+scipy
+scikit-learn
+pandas
+statsmodels
+nibabel
+opencv-python-headless
+matplotlib

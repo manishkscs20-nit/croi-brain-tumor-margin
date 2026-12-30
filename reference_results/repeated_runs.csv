@@ -1,0 +1,3 @@
+model,internal_Dice_WT_mean,internal_Dice_WT_sd,internal_Dice_TC_mean,internal_Dice_TC_sd,internal_Dice_ET_mean,internal_Dice_ET_sd,internal_Dice_mean_mean,internal_Dice_mean_sd,external_Dice_WT_mean,external_Dice_WT_sd,external_Dice_TC_mean,external_Dice_TC_sd,external_Dice_ET_mean,external_Dice_ET_sd,external_Dice_mean_mean,external_Dice_mean_sd
+PE-Net-L,0.899,0.001,0.824,0.004,0.758,0.008,0.827,0.003,0.853,0.008,0.784,0.023,0.788,0.010,0.808,0.014
+PG-NestNet,0.899,0.002,0.828,0.002,0.767,0.002,0.831,0.002,0.853,0.008,0.783,0.006,0.792,0.010,0.810,0.004
